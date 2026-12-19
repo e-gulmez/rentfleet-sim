@@ -34,3 +34,24 @@ Stocks tables: vehicles available at the start of each day by city; Ret. vehicle
 | `csv/S2-K_stocks.csv` | Table S2-K Stocks. Available vehicles at the start of each day by city under S2-K (demand-proportional opening allocation, 10% discount on returns to İstanbul), July 2027. |
 | `csv/S2-K-DRL_rentals.csv` | Table S2-K-DRL Rentals. Daily rental activity by city under S2-K-DRL (demand-proportional opening allocation, daily campaign of the learned policy), July 2027 (fulfilled rentals/rental requests). |
 | `csv/S2-K-DRL_stocks.csv` | Table S2-K-DRL Stocks. Available vehicles at the start of each day by city under S2-K-DRL (demand-proportional opening allocation, daily campaign of the learned policy), July 2027. |
+
+## Additional tables
+
+The following tables are provided in the Excel file and as CSV files only.
+
+Returns tables: vehicles returned to service at the start of each day by city. With the Rentals and Stocks tables they allow the inventory balance S(i,t+1) = S(i,t) - X(i,t) + R(i,t+1) of the article (Eq. 5) to be checked for every city and day.
+
+Campaign tables: the discount (positive) or fee (negative) that the learned policy sets on each day, in per cent of the tariff, for vehicles returned to a city from the other cities ("in") and for the rentals of a city that are returned to it ("own").
+
+| File | Table |
+|---|---|
+| `csv/S0-1_returns.csv` | Table S0-1 Returns. Vehicles returned to service at the start of each day by city under S0-1, July 2027 (cancelled rentals included). |
+| `csv/S0-2_returns.csv` | Table S0-2 Returns. Vehicles returned to service at the start of each day by city under S0-2, July 2027 (cancelled rentals included). |
+| `csv/S1_returns.csv` | Table S1 Returns. Vehicles returned to service at the start of each day by city under S1, July 2027 (cancelled rentals included). |
+| `csv/S1-K_returns.csv` | Table S1-K Returns. Vehicles returned to service at the start of each day by city under S1-K, July 2027 (cancelled rentals included). |
+| `csv/S1-K-DRL_returns.csv` | Table S1-K-DRL Returns. Vehicles returned to service at the start of each day by city under S1-K-DRL, July 2027 (cancelled rentals included). |
+| `csv/S1-K-DRL_campaign.csv` | Table S1-K-DRL Campaign. Levels set by the learned policy on each day under S1-K-DRL, July 2027, in per cent of the tariff: positive values are discounts, negative values fees. "in": on vehicles returned to the city from the other cities; "own": on the rentals of the city that are returned to it. |
+| `csv/S2_returns.csv` | Table S2 Returns. Vehicles returned to service at the start of each day by city under S2, July 2027 (cancelled rentals included). |
+| `csv/S2-K_returns.csv` | Table S2-K Returns. Vehicles returned to service at the start of each day by city under S2-K, July 2027 (cancelled rentals included). |
+| `csv/S2-K-DRL_returns.csv` | Table S2-K-DRL Returns. Vehicles returned to service at the start of each day by city under S2-K-DRL, July 2027 (cancelled rentals included). |
+| `csv/S2-K-DRL_campaign.csv` | Table S2-K-DRL Campaign. Levels set by the learned policy on each day under S2-K-DRL, July 2027, in per cent of the tariff: positive values are discounts, negative values fees. "in": on vehicles returned to the city from the other cities; "own": on the rentals of the city that are returned to it. |

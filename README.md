@@ -12,7 +12,7 @@ Stocks tables: vehicles available at the start of each day by city; Ret. vehicle
 
 ## Files
 
-- `Supplementary_material_daily_results.docx`: the sixteen tables as formatted for the article.
+- `Supplementary_material_daily_results.docx`: all 26 tables in one document.
 - `Supplementary_material_daily_results.xlsx`: the same tables, one sheet per table.
 - `csv/`: the same tables as comma-separated files (UTF-8). Cells such as `2/5` mean two fulfilled rentals out of five requests; import them as text.
 
@@ -37,7 +37,7 @@ Stocks tables: vehicles available at the start of each day by city; Ret. vehicle
 
 ## Additional tables
 
-The following tables are provided in the Excel file and as CSV files only.
+The following tables are provided in the Word file, in the Excel file and as CSV files.
 
 Returns tables: vehicles returned to service at the start of each day by city. With the Rentals and Stocks tables they allow the inventory balance S(i,t+1) = S(i,t) - X(i,t) + R(i,t+1) of the article (Eq. 5) to be checked for every city and day.
 
